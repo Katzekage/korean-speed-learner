@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Pretendard:wght@400;500;700&display=swap');
+
+* {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+}
+
+:root {
+  --pitch: #050505;
+  --card: #111111;
+  --text: #EAEAEA;
+  --accent: #00ff99;
+}
+
+body {
+  background-color: var(--pitch);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--pitch);
+}

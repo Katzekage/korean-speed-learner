@@ -1,0 +1,4432 @@
+{
+  "readings": [
+    {
+      "chapter": 1,
+      "title": "Chapter 1",
+      "texts": [
+        {
+          "id": "ch1",
+          "title": "Chapter 1 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Chapter 2",
+      "texts": [
+        {
+          "id": "ch2",
+          "title": "Chapter 2 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Chapter 3",
+      "texts": [
+        {
+          "id": "ch3",
+          "title": "Chapter 3 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Chapter 4",
+      "texts": [
+        {
+          "id": "ch4",
+          "title": "Chapter 4 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Chapter 5",
+      "texts": [
+        {
+          "id": "ch5",
+          "title": "Chapter 5 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Chapter 6",
+      "texts": [
+        {
+          "id": "ch6",
+          "title": "Chapter 6 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Chapter 7",
+      "texts": [
+        {
+          "id": "ch7",
+          "title": "Chapter 7 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Chapter 8",
+      "texts": [
+        {
+          "id": "ch8",
+          "title": "Chapter 8 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Chapter 9",
+      "texts": [
+        {
+          "id": "ch9",
+          "title": "Chapter 9 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Chapter 10",
+      "texts": [
+        {
+          "id": "ch10",
+          "title": "Chapter 10 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Chapter 11",
+      "texts": [
+        {
+          "id": "ch11",
+          "title": "Chapter 11 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Chapter 12",
+      "texts": [
+        {
+          "id": "ch12",
+          "title": "Chapter 12 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Chapter 13",
+      "texts": [
+        {
+          "id": "ch13",
+          "title": "Chapter 13 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "Chapter 14",
+      "texts": [
+        {
+          "id": "ch14",
+          "title": "Chapter 14 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "Chapter 15",
+      "texts": [
+        {
+          "id": "ch15",
+          "title": "Chapter 15 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Chapter 16",
+      "texts": [
+        {
+          "id": "ch16",
+          "title": "Chapter 16 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "Chapter 17",
+      "texts": [
+        {
+          "id": "ch17",
+          "title": "Chapter 17 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "Chapter 18",
+      "texts": [
+        {
+          "id": "ch18",
+          "title": "Chapter 18 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "Chapter 19",
+      "texts": [
+        {
+          "id": "ch19",
+          "title": "Chapter 19 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "Chapter 20",
+      "texts": [
+        {
+          "id": "ch20",
+          "title": "Chapter 20 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "Chapter 21",
+      "texts": [
+        {
+          "id": "ch21",
+          "title": "Chapter 21 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "Chapter 22",
+      "texts": [
+        {
+          "id": "ch22",
+          "title": "Chapter 22 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "title": "Chapter 23",
+      "texts": [
+        {
+          "id": "ch23",
+          "title": "Chapter 23 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "title": "Chapter 24",
+      "texts": [
+        {
+          "id": "ch24",
+          "title": "Chapter 24 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "title": "Chapter 25",
+      "texts": [
+        {
+          "id": "ch25",
+          "title": "Chapter 25 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "title": "Chapter 26",
+      "texts": [
+        {
+          "id": "ch26",
+          "title": "Chapter 26 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "title": "Chapter 27",
+      "texts": [
+        {
+          "id": "ch27",
+          "title": "Chapter 27 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 28,
+      "title": "Chapter 28",
+      "texts": [
+        {
+          "id": "ch28",
+          "title": "Chapter 28 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 29,
+      "title": "Chapter 29",
+      "texts": [
+        {
+          "id": "ch29",
+          "title": "Chapter 29 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "title": "Chapter 30",
+      "texts": [
+        {
+          "id": "ch30",
+          "title": "Chapter 30 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "Chapter 31",
+      "texts": [
+        {
+          "id": "ch31",
+          "title": "Chapter 31 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "Chapter 32",
+      "texts": [
+        {
+          "id": "ch32",
+          "title": "Chapter 32 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 33,
+      "title": "Chapter 33",
+      "texts": [
+        {
+          "id": "ch33",
+          "title": "Chapter 33 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "title": "Chapter 34",
+      "texts": [
+        {
+          "id": "ch34",
+          "title": "Chapter 34 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 35,
+      "title": "Chapter 35",
+      "texts": [
+        {
+          "id": "ch35",
+          "title": "Chapter 35 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 36,
+      "title": "Chapter 36",
+      "texts": [
+        {
+          "id": "ch36",
+          "title": "Chapter 36 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 37,
+      "title": "Chapter 37",
+      "texts": [
+        {
+          "id": "ch37",
+          "title": "Chapter 37 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 38,
+      "title": "Chapter 38",
+      "texts": [
+        {
+          "id": "ch38",
+          "title": "Chapter 38 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 39,
+      "title": "Chapter 39",
+      "texts": [
+        {
+          "id": "ch39",
+          "title": "Chapter 39 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 40,
+      "title": "Chapter 40",
+      "texts": [
+        {
+          "id": "ch40",
+          "title": "Chapter 40 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 41,
+      "title": "Chapter 41",
+      "texts": [
+        {
+          "id": "ch41",
+          "title": "Chapter 41 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 42,
+      "title": "Chapter 42",
+      "texts": [
+        {
+          "id": "ch42",
+          "title": "Chapter 42 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 43,
+      "title": "Chapter 43",
+      "texts": [
+        {
+          "id": "ch43",
+          "title": "Chapter 43 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 44,
+      "title": "Chapter 44",
+      "texts": [
+        {
+          "id": "ch44",
+          "title": "Chapter 44 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 45,
+      "title": "Chapter 45",
+      "texts": [
+        {
+          "id": "ch45",
+          "title": "Chapter 45 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 46,
+      "title": "Chapter 46",
+      "texts": [
+        {
+          "id": "ch46",
+          "title": "Chapter 46 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 47,
+      "title": "Chapter 47",
+      "texts": [
+        {
+          "id": "ch47",
+          "title": "Chapter 47 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 48,
+      "title": "Chapter 48",
+      "texts": [
+        {
+          "id": "ch48",
+          "title": "Chapter 48 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 49,
+      "title": "Chapter 49",
+      "texts": [
+        {
+          "id": "ch49",
+          "title": "Chapter 49 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 50,
+      "title": "Chapter 50",
+      "texts": [
+        {
+          "id": "ch50",
+          "title": "Chapter 50 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 51,
+      "title": "Chapter 51",
+      "texts": [
+        {
+          "id": "ch51",
+          "title": "Chapter 51 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 52,
+      "title": "Chapter 52",
+      "texts": [
+        {
+          "id": "ch52",
+          "title": "Chapter 52 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 53,
+      "title": "Chapter 53",
+      "texts": [
+        {
+          "id": "ch53",
+          "title": "Chapter 53 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 54,
+      "title": "Chapter 54",
+      "texts": [
+        {
+          "id": "ch54",
+          "title": "Chapter 54 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 55,
+      "title": "Chapter 55",
+      "texts": [
+        {
+          "id": "ch55",
+          "title": "Chapter 55 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 56,
+      "title": "Chapter 56",
+      "texts": [
+        {
+          "id": "ch56",
+          "title": "Chapter 56 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 57,
+      "title": "Chapter 57",
+      "texts": [
+        {
+          "id": "ch57",
+          "title": "Chapter 57 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 58,
+      "title": "Chapter 58",
+      "texts": [
+        {
+          "id": "ch58",
+          "title": "Chapter 58 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 59,
+      "title": "Chapter 59",
+      "texts": [
+        {
+          "id": "ch59",
+          "title": "Chapter 59 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 60,
+      "title": "Chapter 60",
+      "texts": [
+        {
+          "id": "ch60",
+          "title": "Chapter 60 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 61,
+      "title": "Chapter 61",
+      "texts": [
+        {
+          "id": "ch61",
+          "title": "Chapter 61 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 62,
+      "title": "Chapter 62",
+      "texts": [
+        {
+          "id": "ch62",
+          "title": "Chapter 62 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 63,
+      "title": "Chapter 63",
+      "texts": [
+        {
+          "id": "ch63",
+          "title": "Chapter 63 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 64,
+      "title": "Chapter 64",
+      "texts": [
+        {
+          "id": "ch64",
+          "title": "Chapter 64 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 65,
+      "title": "Chapter 65",
+      "texts": [
+        {
+          "id": "ch65",
+          "title": "Chapter 65 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 66,
+      "title": "Chapter 66",
+      "texts": [
+        {
+          "id": "ch66",
+          "title": "Chapter 66 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 67,
+      "title": "Chapter 67",
+      "texts": [
+        {
+          "id": "ch67",
+          "title": "Chapter 67 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 68,
+      "title": "Chapter 68",
+      "texts": [
+        {
+          "id": "ch68",
+          "title": "Chapter 68 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 69,
+      "title": "Chapter 69",
+      "texts": [
+        {
+          "id": "ch69",
+          "title": "Chapter 69 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 70,
+      "title": "Chapter 70",
+      "texts": [
+        {
+          "id": "ch70",
+          "title": "Chapter 70 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 71,
+      "title": "Chapter 71",
+      "texts": [
+        {
+          "id": "ch71",
+          "title": "Chapter 71 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 72,
+      "title": "Chapter 72",
+      "texts": [
+        {
+          "id": "ch72",
+          "title": "Chapter 72 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 73,
+      "title": "Chapter 73",
+      "texts": [
+        {
+          "id": "ch73",
+          "title": "Chapter 73 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 74,
+      "title": "Chapter 74",
+      "texts": [
+        {
+          "id": "ch74",
+          "title": "Chapter 74 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 75,
+      "title": "Chapter 75",
+      "texts": [
+        {
+          "id": "ch75",
+          "title": "Chapter 75 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 76,
+      "title": "Chapter 76",
+      "texts": [
+        {
+          "id": "ch76",
+          "title": "Chapter 76 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 77,
+      "title": "Chapter 77",
+      "texts": [
+        {
+          "id": "ch77",
+          "title": "Chapter 77 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 78,
+      "title": "Chapter 78",
+      "texts": [
+        {
+          "id": "ch78",
+          "title": "Chapter 78 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 79,
+      "title": "Chapter 79",
+      "texts": [
+        {
+          "id": "ch79",
+          "title": "Chapter 79 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 80,
+      "title": "Chapter 80",
+      "texts": [
+        {
+          "id": "ch80",
+          "title": "Chapter 80 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 81,
+      "title": "Chapter 81",
+      "texts": [
+        {
+          "id": "ch81",
+          "title": "Chapter 81 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 82,
+      "title": "Chapter 82",
+      "texts": [
+        {
+          "id": "ch82",
+          "title": "Chapter 82 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 83,
+      "title": "Chapter 83",
+      "texts": [
+        {
+          "id": "ch83",
+          "title": "Chapter 83 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 84,
+      "title": "Chapter 84",
+      "texts": [
+        {
+          "id": "ch84",
+          "title": "Chapter 84 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 85,
+      "title": "Chapter 85",
+      "texts": [
+        {
+          "id": "ch85",
+          "title": "Chapter 85 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 86,
+      "title": "Chapter 86",
+      "texts": [
+        {
+          "id": "ch86",
+          "title": "Chapter 86 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "title": "Chapter 87",
+      "texts": [
+        {
+          "id": "ch87",
+          "title": "Chapter 87 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 88,
+      "title": "Chapter 88",
+      "texts": [
+        {
+          "id": "ch88",
+          "title": "Chapter 88 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 89,
+      "title": "Chapter 89",
+      "texts": [
+        {
+          "id": "ch89",
+          "title": "Chapter 89 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 90,
+      "title": "Chapter 90",
+      "texts": [
+        {
+          "id": "ch90",
+          "title": "Chapter 90 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 91,
+      "title": "Chapter 91",
+      "texts": [
+        {
+          "id": "ch91",
+          "title": "Chapter 91 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "title": "Chapter 92",
+      "texts": [
+        {
+          "id": "ch92",
+          "title": "Chapter 92 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 93,
+      "title": "Chapter 93",
+      "texts": [
+        {
+          "id": "ch93",
+          "title": "Chapter 93 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 94,
+      "title": "Chapter 94",
+      "texts": [
+        {
+          "id": "ch94",
+          "title": "Chapter 94 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 95,
+      "title": "Chapter 95",
+      "texts": [
+        {
+          "id": "ch95",
+          "title": "Chapter 95 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 96,
+      "title": "Chapter 96",
+      "texts": [
+        {
+          "id": "ch96",
+          "title": "Chapter 96 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 97,
+      "title": "Chapter 97",
+      "texts": [
+        {
+          "id": "ch97",
+          "title": "Chapter 97 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 98,
+      "title": "Chapter 98",
+      "texts": [
+        {
+          "id": "ch98",
+          "title": "Chapter 98 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 99,
+      "title": "Chapter 99",
+      "texts": [
+        {
+          "id": "ch99",
+          "title": "Chapter 99 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 100,
+      "title": "Chapter 100",
+      "texts": [
+        {
+          "id": "ch100",
+          "title": "Chapter 100 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 101,
+      "title": "Chapter 101",
+      "texts": [
+        {
+          "id": "ch101",
+          "title": "Chapter 101 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 102,
+      "title": "Chapter 102",
+      "texts": [
+        {
+          "id": "ch102",
+          "title": "Chapter 102 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 103,
+      "title": "Chapter 103",
+      "texts": [
+        {
+          "id": "ch103",
+          "title": "Chapter 103 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 104,
+      "title": "Chapter 104",
+      "texts": [
+        {
+          "id": "ch104",
+          "title": "Chapter 104 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 105,
+      "title": "Chapter 105",
+      "texts": [
+        {
+          "id": "ch105",
+          "title": "Chapter 105 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 106,
+      "title": "Chapter 106",
+      "texts": [
+        {
+          "id": "ch106",
+          "title": "Chapter 106 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 107,
+      "title": "Chapter 107",
+      "texts": [
+        {
+          "id": "ch107",
+          "title": "Chapter 107 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 108,
+      "title": "Chapter 108",
+      "texts": [
+        {
+          "id": "ch108",
+          "title": "Chapter 108 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 109,
+      "title": "Chapter 109",
+      "texts": [
+        {
+          "id": "ch109",
+          "title": "Chapter 109 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 110,
+      "title": "Chapter 110",
+      "texts": [
+        {
+          "id": "ch110",
+          "title": "Chapter 110 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 111,
+      "title": "Chapter 111",
+      "texts": [
+        {
+          "id": "ch111",
+          "title": "Chapter 111 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 112,
+      "title": "Chapter 112",
+      "texts": [
+        {
+          "id": "ch112",
+          "title": "Chapter 112 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 113,
+      "title": "Chapter 113",
+      "texts": [
+        {
+          "id": "ch113",
+          "title": "Chapter 113 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 114,
+      "title": "Chapter 114",
+      "texts": [
+        {
+          "id": "ch114",
+          "title": "Chapter 114 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 115,
+      "title": "Chapter 115",
+      "texts": [
+        {
+          "id": "ch115",
+          "title": "Chapter 115 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 116,
+      "title": "Chapter 116",
+      "texts": [
+        {
+          "id": "ch116",
+          "title": "Chapter 116 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 117,
+      "title": "Chapter 117",
+      "texts": [
+        {
+          "id": "ch117",
+          "title": "Chapter 117 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 118,
+      "title": "Chapter 118",
+      "texts": [
+        {
+          "id": "ch118",
+          "title": "Chapter 118 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 119,
+      "title": "Chapter 119",
+      "texts": [
+        {
+          "id": "ch119",
+          "title": "Chapter 119 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 120,
+      "title": "Chapter 120",
+      "texts": [
+        {
+          "id": "ch120",
+          "title": "Chapter 120 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 121,
+      "title": "Chapter 121",
+      "texts": [
+        {
+          "id": "ch121",
+          "title": "Chapter 121 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 122,
+      "title": "Chapter 122",
+      "texts": [
+        {
+          "id": "ch122",
+          "title": "Chapter 122 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 123,
+      "title": "Chapter 123",
+      "texts": [
+        {
+          "id": "ch123",
+          "title": "Chapter 123 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 124,
+      "title": "Chapter 124",
+      "texts": [
+        {
+          "id": "ch124",
+          "title": "Chapter 124 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 125,
+      "title": "Chapter 125",
+      "texts": [
+        {
+          "id": "ch125",
+          "title": "Chapter 125 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 126,
+      "title": "Chapter 126",
+      "texts": [
+        {
+          "id": "ch126",
+          "title": "Chapter 126 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 127,
+      "title": "Chapter 127",
+      "texts": [
+        {
+          "id": "ch127",
+          "title": "Chapter 127 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 128,
+      "title": "Chapter 128",
+      "texts": [
+        {
+          "id": "ch128",
+          "title": "Chapter 128 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 129,
+      "title": "Chapter 129",
+      "texts": [
+        {
+          "id": "ch129",
+          "title": "Chapter 129 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 130,
+      "title": "Chapter 130",
+      "texts": [
+        {
+          "id": "ch130",
+          "title": "Chapter 130 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 131,
+      "title": "Chapter 131",
+      "texts": [
+        {
+          "id": "ch131",
+          "title": "Chapter 131 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 132,
+      "title": "Chapter 132",
+      "texts": [
+        {
+          "id": "ch132",
+          "title": "Chapter 132 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 133,
+      "title": "Chapter 133",
+      "texts": [
+        {
+          "id": "ch133",
+          "title": "Chapter 133 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 134,
+      "title": "Chapter 134",
+      "texts": [
+        {
+          "id": "ch134",
+          "title": "Chapter 134 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 135,
+      "title": "Chapter 135",
+      "texts": [
+        {
+          "id": "ch135",
+          "title": "Chapter 135 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 136,
+      "title": "Chapter 136",
+      "texts": [
+        {
+          "id": "ch136",
+          "title": "Chapter 136 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 137,
+      "title": "Chapter 137",
+      "texts": [
+        {
+          "id": "ch137",
+          "title": "Chapter 137 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 138,
+      "title": "Chapter 138",
+      "texts": [
+        {
+          "id": "ch138",
+          "title": "Chapter 138 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 139,
+      "title": "Chapter 139",
+      "texts": [
+        {
+          "id": "ch139",
+          "title": "Chapter 139 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 140,
+      "title": "Chapter 140",
+      "texts": [
+        {
+          "id": "ch140",
+          "title": "Chapter 140 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 141,
+      "title": "Chapter 141",
+      "texts": [
+        {
+          "id": "ch141",
+          "title": "Chapter 141 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 142,
+      "title": "Chapter 142",
+      "texts": [
+        {
+          "id": "ch142",
+          "title": "Chapter 142 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 143,
+      "title": "Chapter 143",
+      "texts": [
+        {
+          "id": "ch143",
+          "title": "Chapter 143 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 144,
+      "title": "Chapter 144",
+      "texts": [
+        {
+          "id": "ch144",
+          "title": "Chapter 144 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 145,
+      "title": "Chapter 145",
+      "texts": [
+        {
+          "id": "ch145",
+          "title": "Chapter 145 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 146,
+      "title": "Chapter 146",
+      "texts": [
+        {
+          "id": "ch146",
+          "title": "Chapter 146 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 147,
+      "title": "Chapter 147",
+      "texts": [
+        {
+          "id": "ch147",
+          "title": "Chapter 147 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 148,
+      "title": "Chapter 148",
+      "texts": [
+        {
+          "id": "ch148",
+          "title": "Chapter 148 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 149,
+      "title": "Chapter 149",
+      "texts": [
+        {
+          "id": "ch149",
+          "title": "Chapter 149 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 150,
+      "title": "Chapter 150",
+      "texts": [
+        {
+          "id": "ch150",
+          "title": "Chapter 150 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 151,
+      "title": "Chapter 151",
+      "texts": [
+        {
+          "id": "ch151",
+          "title": "Chapter 151 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 152,
+      "title": "Chapter 152",
+      "texts": [
+        {
+          "id": "ch152",
+          "title": "Chapter 152 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 153,
+      "title": "Chapter 153",
+      "texts": [
+        {
+          "id": "ch153",
+          "title": "Chapter 153 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 154,
+      "title": "Chapter 154",
+      "texts": [
+        {
+          "id": "ch154",
+          "title": "Chapter 154 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 155,
+      "title": "Chapter 155",
+      "texts": [
+        {
+          "id": "ch155",
+          "title": "Chapter 155 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 156,
+      "title": "Chapter 156",
+      "texts": [
+        {
+          "id": "ch156",
+          "title": "Chapter 156 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 157,
+      "title": "Chapter 157",
+      "texts": [
+        {
+          "id": "ch157",
+          "title": "Chapter 157 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 158,
+      "title": "Chapter 158",
+      "texts": [
+        {
+          "id": "ch158",
+          "title": "Chapter 158 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 159,
+      "title": "Chapter 159",
+      "texts": [
+        {
+          "id": "ch159",
+          "title": "Chapter 159 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 160,
+      "title": "Chapter 160",
+      "texts": [
+        {
+          "id": "ch160",
+          "title": "Chapter 160 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 161,
+      "title": "Chapter 161",
+      "texts": [
+        {
+          "id": "ch161",
+          "title": "Chapter 161 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 162,
+      "title": "Chapter 162",
+      "texts": [
+        {
+          "id": "ch162",
+          "title": "Chapter 162 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 163,
+      "title": "Chapter 163",
+      "texts": [
+        {
+          "id": "ch163",
+          "title": "Chapter 163 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 164,
+      "title": "Chapter 164",
+      "texts": [
+        {
+          "id": "ch164",
+          "title": "Chapter 164 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 165,
+      "title": "Chapter 165",
+      "texts": [
+        {
+          "id": "ch165",
+          "title": "Chapter 165 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 166,
+      "title": "Chapter 166",
+      "texts": [
+        {
+          "id": "ch166",
+          "title": "Chapter 166 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 167,
+      "title": "Chapter 167",
+      "texts": [
+        {
+          "id": "ch167",
+          "title": "Chapter 167 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 168,
+      "title": "Chapter 168",
+      "texts": [
+        {
+          "id": "ch168",
+          "title": "Chapter 168 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 169,
+      "title": "Chapter 169",
+      "texts": [
+        {
+          "id": "ch169",
+          "title": "Chapter 169 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 170,
+      "title": "Chapter 170",
+      "texts": [
+        {
+          "id": "ch170",
+          "title": "Chapter 170 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 171,
+      "title": "Chapter 171",
+      "texts": [
+        {
+          "id": "ch171",
+          "title": "Chapter 171 - School day",
+          "korean": "오늘은 학교에 갔어요. 첫 수업은 국어였어요. 선생님이 재미있는 수업을 해주셨어요. 모두 집중했어요. 쉬는 시간에 친구들을 만났어요. 우리는 운동장에서 놀았어요. 점심시간이 되자 우리는 식당에 갔어요. 밥이 맛있었어요. 오후 수업도 재미있었어요. 집에 가는 길이 행복했어요.",
+          "english": "I went to school today. The first class was Korean. The teacher gave a fun lesson. Everyone concentrated. During break time I met my friends. We played in the schoolyard. When lunch time came we went to the dining hall. The food was delicious. The afternoon classes were also fun. The walk home was happy.",
+          "phrases": [
+            "오늘은 학교에 갔어요",
+            "첫 수업은 국어였어요",
+            "선생님이 재미있는 수업을 해주셨어요",
+            "모두 집중했어요",
+            "쉬는 시간에 친구들을 만났어요",
+            "우리는 운동장에서 놀았어요",
+            "점심시간이 되자 우리는 식당에 갔어요",
+            "밥이 맛있었어요",
+            "오후 수업도 재미있었어요",
+            "집에 가는 길이 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 172,
+      "title": "Chapter 172",
+      "texts": [
+        {
+          "id": "ch172",
+          "title": "Chapter 172 - Playing with friends",
+          "korean": "오늘 친구들과 함께 놀았어요. 우리는 공원에 갔어요. 공원이 정말 넓었어요. 우리는 축구를 하기로 했어요. 모두가 열심히 했어요. 경기가 정말 재미있었어요. 그 후에 우리는 쉬었어요. 나무 아래에서 쉬었어요. 나는 친구들이 정말 좋아요. 우리는 내일 또 만나기로 했어요.",
+          "english": "I played with my friends today. We went to the park. The park was really wide. We decided to play soccer. Everyone played hard. The game was really fun. After that we rested. We rested under a tree. I really like my friends. We decided to meet again tomorrow.",
+          "phrases": [
+            "오늘 친구들과 함께 놀았어요",
+            "우리는 공원에 갔어요",
+            "공원이 정말 넓었어요",
+            "우리는 축구를 하기로 했어요",
+            "모두가 열심히 했어요",
+            "경기가 정말 재미있었어요",
+            "그 후에 우리는 쉬었어요",
+            "나무 아래에서 쉬었어요",
+            "나는 친구들이 정말 좋아요",
+            "우리는 내일 또 만나기로 했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 173,
+      "title": "Chapter 173",
+      "texts": [
+        {
+          "id": "ch173",
+          "title": "Chapter 173 - Eating snacks",
+          "korean": "나는 먹을 것을 사고 싶었어요. 편의점에 갔어요. 편의점에 여러 가지가 있었어요. 나는 초콜릿을 샀어요. 친구도 사탕을 샀어요. 우리는 집에 가서 먹었어요. 맛이 정말 좋았어요. 우리는 계속 먹었어요. 나중에 나는 배불러서 쉬었어요. 그것은 정말 즐거웠어요.",
+          "english": "I wanted to buy something to eat. I went to the convenience store. There were many different things in the convenience store. I bought chocolate. My friend bought candy. We went home and ate. The taste was really good. We kept eating. Later I got full and rested. That was really enjoyable.",
+          "phrases": [
+            "나는 먹을 것을 사고 싶었어요",
+            "편의점에 갔어요",
+            "편의점에 여러 가지가 있었어요",
+            "나는 초콜릿을 샀어요",
+            "친구도 사탕을 샀어요",
+            "우리는 집에 가서 먹었어요",
+            "맛이 정말 좋았어요",
+            "우리는 계속 먹었어요",
+            "나중에 나는 배불러서 쉬었어요",
+            "그것은 정말 즐거웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 174,
+      "title": "Chapter 174",
+      "texts": [
+        {
+          "id": "ch174",
+          "title": "Chapter 174 - Visiting grandma",
+          "korean": "지난 주말에 할머니 집에 갔어요. 버스를 타고 가는 길이 정말 좋았어요. 할머니가 나를 반겨주셨어요. 우리는 함께 밥을 먹었어요. 할머니가 옛날 이야기를 많이 해주셨어요. 나는 할머니의 이야기를 정말 좋아해요. 할머니는 항상 친절하셨어요. 우리는 함께 텔레비전을 봤어요. 저녁이 되자 나는 집에 돌아가야 했어요. 할머니가 나를 정정히 배웅해주셨어요.",
+          "english": "I went to grandma's house last weekend. The bus ride there was really nice. Grandma welcomed me. We ate together. Grandma told many old stories. I really like grandma's stories. Grandma was always kind. We watched television together. When evening came I had to go back home. Grandma saw me off properly.",
+          "phrases": [
+            "지난 주말에 할머니 집에 갔어요",
+            "버스를 타고 가는 길이 정말 좋았어요",
+            "할머니가 나를 반겨주셨어요",
+            "우리는 함께 밥을 먹었어요",
+            "할머니가 옛날 이야기를 많이 해주셨어요",
+            "나는 할머니의 이야기를 정말 좋아해요",
+            "할머니는 항상 친절하셨어요",
+            "우리는 함께 텔레비전을 봤어요",
+            "저녁이 되자 나는 집에 돌아가야 했어요",
+            "할머니가 나를 정정히 배웅해주셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 175,
+      "title": "Chapter 175",
+      "texts": [
+        {
+          "id": "ch175",
+          "title": "Chapter 175 - Playing in park",
+          "korean": "오늘은 공원에 갔어요. 공원에 아이들이 많았어요. 나는 미끄럼틀을 탔어요. 미끄럼틀이 정말 길었어요. 그 후에 나는 그네를 탔어요. 그네가 정말 높이 올라갔어요. 나는 행복했어요. 나중에 나는 모래밭에서 놀았어요. 모래로 성을 만들었어요. 나는 오래 놀았어요.",
+          "english": "I went to the park today. There were many children in the park. I went down the slide. The slide was really long. After that I went on the swing. The swing went really high. I was happy. Later I played in the sandbox. I built a castle with sand. I played for a long time.",
+          "phrases": [
+            "오늘은 공원에 갔어요",
+            "공원에 아이들이 많았어요",
+            "나는 미끄럼틀을 탔어요",
+            "미끄럼틀이 정말 길었어요",
+            "그 후에 나는 그네를 탔어요",
+            "그네가 정말 높이 올라갔어요",
+            "나는 행복했어요",
+            "나중에 나는 모래밭에서 놀았어요",
+            "모래로 성을 만들었어요",
+            "나는 오래 놀았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 176,
+      "title": "Chapter 176",
+      "texts": [
+        {
+          "id": "ch176",
+          "title": "Chapter 176 - Beach vacation",
+          "korean": "여름방학에 가족이 바다에 갔어요. 차를 타고 가는 길이 정말 길었어요. 드디어 바다에 도착했어요. 바다가 정말 넓고 파랬어요. 나는 아빠와 함께 헤엄쳤어요. 물이 정말 차가웠어요. 그 후에 우리는 해변에서 쉬었어요. 엄마가 과일을 주셨어요. 우리는 모두 행복했어요. 그것은 정말 즐거운 하루였어요.",
+          "english": "Our family went to the beach during summer vacation. The drive there was really long. We finally arrived at the beach. The beach was really wide and blue. I swam with dad. The water was really cold. After that we rested on the beach. Mom gave us fruit. We were all happy. That was a really enjoyable day.",
+          "phrases": [
+            "여름방학에 가족이 바다에 갔어요",
+            "차를 타고 가는 길이 정말 길었어요",
+            "드디어 바다에 도착했어요",
+            "바다가 정말 넓고 파랬어요",
+            "나는 아빠와 함께 헤엄쳤어요",
+            "물이 정말 차가웠어요",
+            "그 후에 우리는 해변에서 쉬었어요",
+            "엄마가 과일을 주셨어요",
+            "우리는 모두 행복했어요",
+            "그것은 정말 즐거운 하루였어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 177,
+      "title": "Chapter 177",
+      "texts": [
+        {
+          "id": "ch177",
+          "title": "Chapter 177 - Movie night",
+          "korean": "주말에 나는 영화관에 갔어요. 엄마와 함께 갔어요. 영화관에 사람이 많았어요. 우리는 표를 샀어요. 그 후에 팝콘을 샀어요. 팝콘이 맛있었어요. 영화가 시작되었어요. 영화가 정말 재미있었어요. 나는 계속 웃었어요. 영화가 끝났을 때 나는 아쉬웠어요.",
+          "english": "I went to the movie theater on the weekend. I went with mom. There were many people at the movie theater. We bought tickets. After that we bought popcorn. The popcorn was delicious. The movie started. The movie was really interesting. I kept laughing. When the movie ended I was sad.",
+          "phrases": [
+            "주말에 나는 영화관에 갔어요",
+            "엄마와 함께 갔어요",
+            "영화관에 사람이 많았어요",
+            "우리는 표를 샀어요",
+            "그 후에 팝콘을 샀어요",
+            "팝콘이 맛있었어요",
+            "영화가 시작되었어요",
+            "영화가 정말 재미있었어요",
+            "나는 계속 웃었어요",
+            "영화가 끝났을 때 나는 아쉬웠어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 178,
+      "title": "Chapter 178",
+      "texts": [
+        {
+          "id": "ch178",
+          "title": "Chapter 178 - School lunch",
+          "korean": "점심시간이 되자 나는 식당에 갔어요. 모든 친구들이 함께 갔어요. 오늘 메뉴는 쌀밥과 된장국이었어요. 반찬이 정말 많았어요. 모두가 맛있게 먹었어요. 나는 모든 것을 다 먹었어요. 그 후에 나는 화장실에 가서 손을 씻었어요. 오후 수업이 더 힘들었어요. 그래도 나는 행복했어요.",
+          "english": "When lunch time came I went to the dining hall. All my friends came together. Today's menu was rice and soybean soup. There were many side dishes. Everyone ate deliciously. I ate everything. After that I went to the bathroom and washed my hands. The afternoon classes were harder. But I was still happy.",
+          "phrases": [
+            "점심시간이 되자 나는 식당에 갔어요",
+            "모든 친구들이 함께 갔어요",
+            "오늘 메뉴는 쌀밥과 된장국이었어요",
+            "반찬이 정말 많았어요",
+            "모두가 맛있게 먹었어요",
+            "나는 모든 것을 다 먹었어요",
+            "그 후에 나는 화장실에 가서 손을 씻었어요",
+            "오후 수업이 더 힘들었어요",
+            "그래도 나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 179,
+      "title": "Chapter 179",
+      "texts": [
+        {
+          "id": "ch179",
+          "title": "Chapter 179 - Music class",
+          "korean": "오늘 음악 시간이 있었어요. 선생님이 새로운 노래를 가르쳐주셨어요. 노래가 정말 쉬웠어요. 모두가 함께 불렀어요. 그 후에 선생님이 악기를 보여주셨어요. 악기가 정말 멋있었어요. 나는 악기를 치고 싶었어요. 선생님이 나를 허락해주셨어요. 나는 악기를 쳤어요. 소리가 정말 좋았어요.",
+          "english": "There was music class today. The teacher taught us a new song. The song was really easy. Everyone sang together. After that the teacher showed us instruments. The instruments were really cool. I wanted to play the instruments. The teacher allowed me. I played the instruments. The sound was really good.",
+          "phrases": [
+            "오늘 음악 시간이 있었어요",
+            "선생님이 새로운 노래를 가르쳐주셨어요",
+            "노래가 정말 쉬웠어요",
+            "모두가 함께 불렀어요",
+            "그 후에 선생님이 악기를 보여주셨어요",
+            "악기가 정말 멋있었어요",
+            "나는 악기를 치고 싶었어요",
+            "선생님이 나를 허락해주셨어요",
+            "나는 악기를 쳤어요",
+            "소리가 정말 좋았어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 180,
+      "title": "Chapter 180",
+      "texts": [
+        {
+          "id": "ch180",
+          "title": "Chapter 180 - Drawing pictures",
+          "korean": "오늘 미술 시간에 그림을 그렸어요. 선생님이 풍경을 그리라고 하셨어요. 나는 산과 나무를 그렸어요. 색칠하기가 정말 재미있었어요. 나는 여러 가지 색을 사용했어요. 그림이 정말 멋있게 나왔어요. 모든 친구들의 그림도 좋았어요. 선생님이 우리 그림을 칭찬해주셨어요. 나는 행복했어요. 나중에 나는 그림을 집에 가져갔어요.",
+          "english": "During art class I drew pictures. The teacher asked us to draw a landscape. I drew mountains and trees. Coloring was really fun. I used many different colors. The picture turned out really cool. All my friends' pictures were also good. The teacher praised our pictures. I was happy. Later I took the picture home.",
+          "phrases": [
+            "오늘 미술 시간에 그림을 그렸어요",
+            "선생님이 풍경을 그리라고 하셨어요",
+            "나는 산과 나무를 그렸어요",
+            "색칠하기가 정말 재미있었어요",
+            "나는 여러 가지 색을 사용했어요",
+            "그림이 정말 멋있게 나왔어요",
+            "모든 친구들의 그림도 좋았어요",
+            "선생님이 우리 그림을 칭찬해주셨어요",
+            "나는 행복했어요",
+            "나중에 나는 그림을 집에 가져갔어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 181,
+      "title": "Chapter 181",
+      "texts": [
+        {
+          "id": "ch181",
+          "title": "Chapter 181 - Morning routine",
+          "korean": "오늘 아침에 일어났어요. 창밖을 봤어요. 날씨가 정말 좋았어요. 햇빛이 밝고 따뜻했어요. 나는 학교에 가기로 했어요. 아침밥을 먹었어요. 엄마가 주신 밥이 너무 맛있었어요. 나는 행복했어요. 학교에 갔어요. 친구들을 만났어요.",
+          "english": "I woke up this morning. I looked outside the window. The weather was really nice. The sunlight was bright and warm. I decided to go to school. I had breakfast. The rice that mom gave me was very delicious. I was happy. I went to school. I met my friends.",
+          "phrases": [
+            "오늘 아침에 일어났어요",
+            "창밖을 봤어요",
+            "날씨가 정말 좋았어요",
+            "햇빛이 밝고 따뜻했어요",
+            "나는 학교에 가기로 했어요",
+            "아침밥을 먹었어요",
+            "엄마가 주신 밥이 너무 맛있었어요",
+            "나는 행복했어요",
+            "학교에 갔어요",
+            "친구들을 만났어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 182,
+      "title": "Chapter 182",
+      "texts": [
+        {
+          "id": "ch182",
+          "title": "Chapter 182 - Cafe visit",
+          "korean": "나는 카페에 갔어요. 카페에서 커피를 마셨어요. 친구도 함께 갔어요. 우리는 오랫동안 얘기했어요. 시간이 빨리 지났어요. 카페가 조용했어요. 배경음악이 정말 좋았어요. 우리는 계속 웃었어요. 커피가 뜨거웠어요. 나는 행복했어요.",
+          "english": "I went to a cafe. I drank coffee at the cafe. My friend came together. We talked for a long time. Time passed quickly. The cafe was quiet. The background music was really nice. We kept laughing. The coffee was hot. I was happy.",
+          "phrases": [
+            "나는 카페에 갔어요",
+            "카페에서 커피를 마셨어요",
+            "친구도 함께 갔어요",
+            "우리는 오랫동안 얘기했어요",
+            "시간이 빨리 지났어요",
+            "카페가 조용했어요",
+            "배경음악이 정말 좋았어요",
+            "우리는 계속 웃었어요",
+            "커피가 뜨거웠어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 183,
+      "title": "Chapter 183",
+      "texts": [
+        {
+          "id": "ch183",
+          "title": "Chapter 183 - Rainy walk home",
+          "korean": "집에 가는 길에 갑자기 비가 왔어요. 나는 우산을 가졌어요. 비가 계속 흙흙 내렸어요. 길이 완전히 젖었어요. 나는 빨리 걸었어요. 엄마가 집에서 나를 기다렸어요. 나는 집에 도착했어요. 옷을 갈아입었어요. 엄마가 따뜻한 차를 준비했어요. 나는 뜨거운 차를 마셨어요.",
+          "english": "It suddenly rained on the way home. I had an umbrella. The rain kept falling. The road got completely wet. I walked fast. Mom waited for me at home. I arrived home. I changed my clothes. Mom prepared warm tea. I drank hot tea.",
+          "phrases": [
+            "집에 가는 길에 갑자기 비가 왔어요",
+            "나는 우산을 가졌어요",
+            "비가 계속 흙흙 내렸어요",
+            "길이 완전히 젖었어요",
+            "나는 빨리 걸었어요",
+            "엄마가 집에서 나를 기다렸어요",
+            "나는 집에 도착했어요",
+            "옷을 갈아입었어요",
+            "엄마가 따뜻한 차를 준비했어요",
+            "나는 뜨거운 차를 마셨어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 184,
+      "title": "Chapter 184",
+      "texts": [
+        {
+          "id": "ch184",
+          "title": "Chapter 184 - Library reading",
+          "korean": "나는 책을 읽고 싶었어요. 도서관에 갔어요. 도서관이 정말 조용했어요. 책이 정말 많았어요. 나는 좋아하는 책을 찾았어요. 편한 의자에 앉았어요. 책을 읽기 시작했어요. 시간이 빨리 지났어요. 책이 정말 재미있었어요. 나는 계속 읽었어요.",
+          "english": "I wanted to read books. I went to the library. The library was really quiet. There were many books. I found my favorite book. I sat in a comfortable chair. I started reading. Time passed quickly. The book was really interesting. I kept reading.",
+          "phrases": [
+            "나는 책을 읽고 싶었어요",
+            "도서관에 갔어요",
+            "도서관이 정말 조용했어요",
+            "책이 정말 많았어요",
+            "나는 좋아하는 책을 찾았어요",
+            "편한 의자에 앉았어요",
+            "책을 읽기 시작했어요",
+            "시간이 빨리 지났어요",
+            "책이 정말 재미있었어요",
+            "나는 계속 읽었어요"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 185,
+      "title": "Chapter 185",
+      "texts": [
+        {
+          "id": "ch185",
+          "title": "Chapter 185 - Family dinner",
+          "korean": "엄마가 저녁을 준비했어요. 냄새가 정말 좋았어요. 아빠가 집에 왔어요. 나는 아빠를 환영했어요. 우리는 모두 밥을 먹었어요. 밥이 너무 맛있었어요. 엄마가 만든 반찬이 정말 좋았어요. 우리는 오랫동안 얘기했어요. 아빠가 웃었어요. 나는 행복했어요.",
+          "english": "Mom prepared dinner. The smell was really nice. Dad came home. I welcomed dad. We all ate rice together. The rice was very delicious. The side dishes that mom made were really good. We talked for a long time. Dad laughed. I was happy.",
+          "phrases": [
+            "엄마가 저녁을 준비했어요",
+            "냄새가 정말 좋았어요",
+            "아빠가 집에 왔어요",
+            "나는 아빠를 환영했어요",
+            "우리는 모두 밥을 먹었어요",
+            "밥이 너무 맛있었어요",
+            "엄마가 만든 반찬이 정말 좋았어요",
+            "우리는 오랫동안 얘기했어요",
+            "아빠가 웃었어요",
+            "나는 행복했어요"
+          ]
+        }
+      ]
+    }
+  ]
+}
