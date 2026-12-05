@@ -4,6 +4,8 @@
 
 * {
   font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  /* Prevent zoom on inputs */
+  -webkit-text-size-adjust: 100%;
 }
 
 :root {
@@ -11,17 +13,73 @@
   --card: #111111;
   --text: #EAEAEA;
   --accent: #00ff99;
+  
+  /* Mobile viewport adjustments */
+  --safe-top: max(0px, env(safe-area-inset-top));
+  --safe-bottom: max(0px, env(safe-area-inset-bottom));
+  --safe-left: max(0px, env(safe-area-inset-left));
+  --safe-right: max(0px, env(safe-area-inset-right));
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
 
 body {
   background-color: var(--pitch);
   color: var(--text);
-  margin: 0;
-  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 #root {
-  width: 100%;
-  min-height: 100vh;
+  min-height: 100dvh; /* 100% of device viewport height */
   background-color: var(--pitch);
+  display: flex;
+  flex-direction: column;
 }
+
+/* Mobile-first responsive text sizing */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+  
+  body, #root {
+    padding-top: var(--safe-top);
+    padding-bottom: var(--safe-bottom);
+    padding-left: var(--safe-left);
+    padding-right: var(--safe-right);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1025px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Touch-friendly sizing */
+@media (hover: none) and (pointer: coarse) {
+  /* Mobile/touch devices */
+  button, [role="button"], input, textarea, select {
+    min-height: 44px; /* Apple's recommended touch target */
+    min-width: 44px;
+  }
+}
+
+/* Prevent double tap zoom on buttons */
+button, a, input[type="button"], input[type="submit"] {
+  touch-action: manipulation;
+}
+
